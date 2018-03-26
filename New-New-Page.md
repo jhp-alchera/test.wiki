@@ -19,4 +19,8 @@ h
 
 echo 'hello world!'
 ```
+```c++
+#!/usr/bin/bash
 
+echo 'hello world!'
+```
